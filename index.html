@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prezenter — Maktab va studentlar uchun prezentatsiyalar</title>
+    <meta name="description" content="Sifatli, arzon va tezkor prezentatsiyalar tayyorlab beramiz. Maktab o'quvchilari va talabalar uchun professional xizmat.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="logo.png" type="image/png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- ===== NAVBAR ===== -->
+        <nav class="navbar" id="navbar">
+            <a href="#" class="nav-logo">
+                <img src="logo.png" alt="Prezenter" class="nav-logo-img">
+                <span class="nav-logo-text">Prezenter</span>
+            </a>
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#xizmatlar" class="nav-link">Xizmatlar</a>
+                <a href="#narxlar" class="nav-link">Narxlar</a>
+                <a href="#buyurtma" class="nav-cta">📞 Buyurtma berish</a>
+            </div>
+        </nav>
+
+        <div class="mobile-overlay" id="mobile-overlay"></div>
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="bosh">
+            <div class="hero-bg">
+                <div class="hero-bg-orb"></div>
+                <div class="hero-bg-orb"></div>
+                <div class="hero-bg-orb"></div>
+                <div class="hero-grid"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="hero-badge-dot"></span>
+                    Buyurtma qabul qilinmoqda
+                </div>
+
+                <h1 class="hero-title">
+                    Maktab va studentlar uchun <span class="hero-title-gradient">Prezentatsiyalar</span>
+                </h1>
+
+                <p class="hero-desc">
+                    Siz uchun sifatli va chiroyli prezentatsiyalar tayyorlab beramiz. 
+                    Mavzu va talablarni yuboring — biz yaratamiz!
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#buyurtma" class="btn-primary">
+                        🚀 Buyurtma berish
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">50+</div>
+                        <div class="hero-stat-label">Bajarilgan loyihalar</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">100%</div>
+                        <div class="hero-stat-label">Mijozlar mamnuniyati</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">24h</div>
+                        <div class="hero-stat-label">Tezkor bajarish</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES ===== -->
+        <section class="section services" id="xizmatlar">
+            <div class="section-header reveal">
+                <div class="section-label">Xizmatlar</div>
+                <h2 class="section-title">Nimalar Qila Olamiz?</h2>
+                <p class="section-desc">
+                    Maktab o'quvchilari va talabalar uchun arzon hamda sifatli prezentatsiyalar tayyorlaymiz
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card reveal" style="--card-accent: #7c5cfc; --card-bg: rgba(124,92,252,0.12);">
+                    <div class="service-icon">🎓</div>
+                    <h3 class="service-title">O'quv Prezentatsiyalar</h3>
+                    <p class="service-desc">
+                        Universitet, maktab va kurslar uchun taqdimotlar. Ilmiy ishlar, referat va diplom loyihalar uchun.
+                    </p>
+                </div>
+
+                <div class="service-card reveal" style="--card-accent: #4ecdc4; --card-bg: rgba(78,205,196,0.12);">
+                    <div class="service-icon">💼</div>
+                    <h3 class="service-title">Studentlar uchun</h3>
+                    <p class="service-desc">
+                        SRO, Referat, kurs ishi va diplom loyihalari uchun professional taqdimotlar.
+                    </p>
+                </div>
+
+                <div class="service-card reveal" style="--card-accent: #ff6b6b; --card-bg: rgba(255,107,107,0.12);">
+                    <div class="service-icon">🎨</div>
+                    <h3 class="service-title">Kreativ Dizayn</h3>
+                    <p class="service-desc">
+                        Zamonaviy, chiroyli va premium dizaynli slaydlar. Animatsiya va maxsus effektlar bilan.
+                    </p>
+                </div>
+
+                <div class="service-card reveal" style="--card-accent: #feca57; --card-bg: rgba(254,202,87,0.12);">
+                    <div class="service-icon">📊</div>
+                    <h3 class="service-title">Infografika</h3>
+                    <p class="service-desc">
+                        Ma'lumomtlarni chiroyli grafik va diagrammalar orqali tushuntirish.
+                    </p>
+                </div>
+
+                <div class="service-card reveal" style="--card-accent: #ff9ff3; --card-bg: rgba(255,159,243,0.12);">
+                    <div class="service-icon">🖼️</div>
+                    <h3 class="service-title">Shablonlar</h3>
+                    <p class="service-desc">
+                        Tayyor shablonlar yoki maxsus dizayn. PowerPoint, Google Slides va Keynote uchun.
+                    </p>
+                </div>
+
+                <div class="service-card reveal" style="--card-accent: #48dbfb; --card-bg: rgba(72,219,251,0.12);">
+                    <div class="service-icon">⚡</div>
+                    <h3 class="service-title">Tezkor Buyurtma</h3>
+                    <p class="service-desc">
+                        Shoshilinch buyurtmalar? 24 soat ichida tayyorlab beramiz. Express xizmat!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HOW IT WORKS ===== -->
+        <section class="section how-it-works">
+            <div class="section-header reveal">
+                <div class="section-label">Jarayon</div>
+                <h2 class="section-title">Qanday Ishlaydi?</h2>
+                <p class="section-desc">3 oddiy qadam bilan buyurtma bering</p>
+            </div>
+
+            <div class="steps-container reveal">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Buyurtma bering</h3>
+                    <p class="step-desc">Telegram orqali yoki formani to'ldiring. Mavzu va talablarni yozing.</p>
+                </div>
+
+                <div class="step-arrow">→</div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Biz yaratamiz</h3>
+                    <p class="step-desc">Professional dizaynerlar sizning prezentatsiyangizni tayyorlashadi.</p>
+                </div>
+
+                <div class="step-arrow">→</div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Tayyor!</h3>
+                    <p class="step-desc">Tayyor faylni oling va prezentatsiyangizni namoyish qiling.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PRICING ===== -->
+        <section class="section pricing" id="narxlar">
+            <div class="section-header reveal">
+                <div class="section-label">Narxlar</div>
+                <h2 class="section-title">Qulay Narxlar</h2>
+                <p class="section-desc">Har qanday budjetga mos variantlar</p>
+            </div>
+
+            <div class="pricing-grid reveal">
+                <div class="price-card">
+                    <h3 class="price-name">Maktab o'quvchilari uchun</h3>
+                    <div class="price-amount">8 000</div>
+                    <div class="price-currency">so'm / slayd</div>
+                    <ul class="price-features">
+                        <li>Maktab fanlari uchun</li>
+                        <li>Oddiy dizayn</li>
+                        <li>Matn va rasm joylash</li>
+                        <li>1 kun ichida tayyor</li>
+                    </ul>
+                    <a href="#buyurtma" class="price-btn outline">Buyurtma berish</a>
+                </div>
+
+                <div class="price-card">
+                    <h3 class="price-name">Oddiy</h3>
+                    <div class="price-amount">10 000</div>
+                    <div class="price-currency">so'm / slayd</div>
+                    <ul class="price-features">
+                        <li>5-10 ta slayd</li>
+                        <li>Oddiy dizayn</li>
+                        <li>Matn joylash</li>
+                        <li>1 kun ichida tayyor</li>
+                    </ul>
+                    <a href="#buyurtma" class="price-btn outline">Buyurtma berish</a>
+                </div>
+
+                <div class="price-card featured">
+                    <h3 class="price-name">Studentlar uchun</h3>
+                    <div class="price-amount">15 000</div>
+                    <div class="price-currency">so'm / slayd</div>
+                    <ul class="price-features">
+                        <li>10-20 ta slayd</li>
+                        <li>Premium dizayn</li>
+                        <li>Infografika va diagrammalar</li>
+                        <li>Animatsiyalar</li>
+                        <li>1 kun ichida tayyor</li>
+                    </ul>
+                    <a href="#buyurtma" class="price-btn outline">Buyurtma berish</a>
+                </div>
+
+                <div class="price-card">
+                    <h3 class="price-name">Premium / Diplom</h3>
+                    <div class="price-amount">20 000</div>
+                    <div class="price-currency">so'm / slayd</div>
+                    <ul class="price-features">
+                        <li>Cheksiz slaydlar</li>
+                        <li>Eksklyuziv dizayn</li>
+                        <li>Video va 3D elementlar</li>
+                        <li>Bepul tuzatishlar</li>
+                        <li>Express 12 soat</li>
+                    </ul>
+                    <a href="#buyurtma" class="price-btn outline">Buyurtma berish</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section class="section contact" id="buyurtma">
+            <div class="contact-container">
+                <div class="contact-info reveal">
+                    <h2>Buyurtma Berish <span class="hero-title-gradient">Juda Oson!</span></h2>
+                    <p class="contact-info-desc">
+                        Telegramga yozing yoki qo'ng'iroq qiling — biz tezda javob beramiz va prezentatsiyangizni tayyorlaymiz.
+                    </p>
+
+                    <div class="contact-methods">
+                        <a href="https://t.me/+998959882421" target="_blank" rel="noopener" class="contact-method">
+                            <div class="contact-method-icon telegram">✈️</div>
+                            <div class="contact-method-text">
+                                <div class="contact-method-label">Telegram — Buyurtma uchun</div>
+                                <div class="contact-method-value">+998 95 988 24 21</div>
+                            </div>
+                            <span class="contact-method-arrow">→</span>
+                        </a>
+
+                        <a href="tel:+998959882421" class="contact-method">
+                            <div class="contact-method-icon phone">📞</div>
+                            <div class="contact-method-text">
+                                <div class="contact-method-label">Telefon — Buyurtma</div>
+                                <div class="contact-method-value">+998 95 988 24 21</div>
+                            </div>
+                            <span class="contact-method-arrow">→</span>
+                        </a>
+
+                        <a href="tel:+998909722421" class="contact-method">
+                            <div class="contact-method-icon phone">📞</div>
+                            <div class="contact-method-text">
+                                <div class="contact-method-label">Qo'shimcha telefon</div>
+                                <div class="contact-method-value">+998 90 972 24 21</div>
+                            </div>
+                            <span class="contact-method-arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="reveal">
+                    <form class="order-form-card" id="order-form">
+                        <h3 class="order-form-title">📝 Buyurtma formasi</h3>
+                        <p class="order-form-desc">To'ldiring va Telegram orqali yuboring</p>
+
+                        <div class="form-group">
+                            <label class="form-label">Ismingiz</label>
+                            <input class="form-input" type="text" id="name" placeholder="Ismingizni kiriting" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Telefon raqam</label>
+                            <input class="form-input" type="tel" id="phone" placeholder="+998 __ ___ __ __" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Prezentatsiya turi</label>
+                            <select class="form-select" id="type" required>
+                                <option value="">Tanlang...</option>
+                                <option value="O'quv">🎓 O'quv prezentatsiya</option>
+                                <option value="Studentlar uchun">💼 Studentlar uchun (SRO/Referat)</option>
+                                <option value="Kreativ">🎨 Kreativ dizayn</option>
+                                <option value="Infografika">📊 Infografika</option>
+                                <option value="Boshqa">📄 Boshqa</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Slaydlar soni</label>
+                            <input class="form-input" type="text" id="slides" placeholder="Masalan: 10-15 ta">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Qo'shimcha tafsilotlar</label>
+                            <textarea class="form-textarea" id="details" placeholder="Mavzu, talablar, deadline..."></textarea>
+                        </div>
+
+                        <button type="submit" class="form-submit" id="submit-btn">
+                            🚀 Telegramga yuborish
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="Prezenter" class="footer-logo-img">
+                    <span class="footer-logo-text">Prezenter</span>
+                </div>
+                <p class="footer-copy">© 2026 Prezenter. Barcha huquqlar himoyalangan.</p>
+                <div class="footer-links">
+                    <a href="#xizmatlar" class="footer-link">Xizmatlar</a>
+                    <a href="#narxlar" class="footer-link">Narxlar</a>
+                    <a href="#buyurtma" class="footer-link">Aloqa</a>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Toast Notification Area -->
+        <div id="toast-container"></div>
+
+        <!-- Scroll to Top Button -->
+        <button class="scroll-to-top" id="scroll-to-top" aria-label="Tepaga qaytish">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 15l-6-6-6 6" />
+            </svg>
+        </button>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
